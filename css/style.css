@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;}
+
+
+
+    html,h1,h2,h3,h4,h5,h6,li {font-family: "Rubik", sans-serif}
+
+h1{font-size: 4em;}
+
+h2{font-size: 2em;}
+
+h3{color: #e80013;}
+
+li{
+    font-size: 1.5em; }
+
+header > .w3-bar,
+header nav {
+    display: block;
+    width: 100%;}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav li {
+    float: none;
+}
+
+html,body,p {font-family: "kanit", sans-serif}
+
+header.w3-container {
+    background-color: #e80013;
+}
+
+body {
+    background-color: white;}
